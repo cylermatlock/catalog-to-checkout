@@ -1,3 +1,4 @@
+import tms730400_002 from "@/assets/products/tms/tms-730400-002.jpg.asset.json";
 import thermx_garment_inner_face from "@/assets/products/thermx/therm-x-garment-inner-face.jpg.asset.json";
 import thermx_tx0101_shoulder from "@/assets/products/thermx/therm-x-tx0101-shoulder.jpg.asset.json";
 import thermx_tx0101_shoulder_back from "@/assets/products/thermx/therm-x-tx0101-shoulder-back.jpg.asset.json";
@@ -9823,7 +9824,7 @@ export const productDetails: Record<string, ProductDetail> = {
       "Made in the USA",
     ],
     gallery: [
-      { src: "/assets/products/bsw/tms-730400-002.png", alt: "GMTS Deluxe Hi-Low Butcher Block Work Table" },
+      { src: tms730400_002.url, alt: "GMTS Deluxe Hi-Low Butcher Block Work Table" },
     ],
     specGroups: [
       {

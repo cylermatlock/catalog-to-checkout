@@ -1,3 +1,7 @@
+import phsSmdc007 from "@/assets/products/phs/phs-smdc-007.jpg.asset.json";
+import tms720761_001 from "@/assets/products/tms/tms-720761-001.jpg.asset.json";
+import tmsElectricMat from "@/assets/products/tms/tms-electric-hilo-mat-table.jpg.asset.json";
+import tms730400_002 from "@/assets/products/tms/tms-730400-002.jpg.asset.json";
 import thermx_garment_inner_face from "@/assets/products/thermx/therm-x-garment-inner-face.jpg.asset.json";
 import thermx_tx0101_shoulder from "@/assets/products/thermx/therm-x-tx0101-shoulder.jpg.asset.json";
 import thermx_tx0101_shoulder_back from "@/assets/products/thermx/therm-x-tx0101-shoulder-back.jpg.asset.json";
@@ -658,7 +662,7 @@ export const productImages: Record<string, string> = {
   "255": productAsset("bsw/nc14600.jpg"),
   "256": productAsset("bsw/parts-reformer-box.jpg?v=2"),
   "257": productAsset("bsw/phs-am-660.png"),
-  "258": productAsset("bsw/phs-smdc-007-57lg.png"),
+  "258": phsSmdc007.url,
   "259": productAsset("bsw/rich-400-8722.jpg?v=2"),
   "260": productAsset("bsw/rich-dq8200.jpg?v=2"),
   "261": productAsset("bsw/rich-dqcart-2.jpg"),
@@ -731,20 +735,20 @@ export const productImages: Record<string, string> = {
   "326": productAsset("bsw/tko-921hr.png?v=2"),
   "327": productAsset("bsw/tko-92att-db.jpg?v=2"),
   
-  "329": productAsset("bsw/tms-720169-002.png"),
+  "329": tms720169_001.url,
   "330": productAsset("bsw/tms-720515-001.jpg?v=7"),
   "331": productAsset("bsw/tms-720589-001.jpg?v=7"),
   "802": productAsset("tms-720588-001-front.jpg"),
   "803": productAsset("tko-899asr/angled.jpg"),
 
   "332": productAsset("bsw/tms-720639-001.jpg?v=7"),
-  "333": productAsset("bsw/tms-720761-001.png"),
+  "333": tms720761_001.url,
   "334": productAsset("bsw/tms-720870-001.jpg?v=7"),
-  "335": productAsset("bsw/tms-730144.png"),
+  "335": tmsBolsters.url,
   "336": productAsset("bsw/tms-730155.jpg?v=7"),
-  "337": productAsset("bsw/tms-730259.png"),
-  "338": productAsset("bsw/tms-730260.png"),
-  "339": productAsset("bsw/tms-730400-002.png"),
+  "337": tmsElectricMat.url,
+  "338": tmsElectricMat.url,
+  "339": tms730400_002.url,
   "340": productAsset("gmts/oak-treatment-tables/view-1.jpg"),
   // GMTS Deluxe Oak Mat Tables - size variants (share image with id 6)
   "341": productAsset("gmts-low-mat-table.png"),
