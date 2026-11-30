@@ -15,8 +15,8 @@ describe("Requested FAB heating and diagnostic SKUs", () => {
     expect(matches[0]?.id).toBe(id);
   });
 
-  it("keeps new products off the BSW list", () => {
-    for (const id of ["887", "888", "889", "890", "891", "892"]) {
+  it("keeps products not on a BSW estimate off the BSW list", () => {
+    for (const id of ["887", "888", "889", "892"]) {
       const product = products.find((item) => item.id === id);
       expect(product).toBeDefined();
       expect(product?.bsw === true).toBe(false);
