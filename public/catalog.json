@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-11T20:11:05.379Z",
+  "generatedAt": "2026-11-30T21:00:51.659Z",
   "products": [
     {
       "id": "1065",
@@ -7562,6 +7562,30 @@
         "Height adjusts 18\"–37\"; 27\"W x 76\"L",
         "Head +45° to -90°, lower extremity 0–78°, armrests +45° to -90°",
         "500 lb load capacity",
+        "(4) total locking casters, ADA compliant"
+      ]
+    },
+    {
+      "id": "1071",
+      "sku": "AM BA234",
+      "aliasSkus": [],
+      "name": "Armedica AM-BA234 Bar Activated Bariatric 2-Section Treatment Table — 34\" Wide",
+      "brand": "Armedica",
+      "category": "Rehab Furniture",
+      "subcategory": "Hi-Lo Tables",
+      "condition": "new",
+      "image": "/catalog-assets/08896fdb-7ce3-40d8-acce-3fe8a4f5d8e4/amba234.jpg",
+      "images": [
+        "/catalog-assets/08896fdb-7ce3-40d8-acce-3fe8a4f5d8e4/amba234.jpg"
+      ],
+      "description": [
+        "Bariatric 2-section top with bar-activated hi-lo control",
+        "Load capacity: 500 lbs",
+        "34\"W x 76\"L x 18–37\"H",
+        "Steel base with dual foot bar control",
+        "Lower extremity angle ranges from 0 to 75°",
+        "34 oz heavy-duty vinyl with Permablok 3® bacterial protection",
+        "1.5\" high density foam with rounded corners",
         "(4) total locking casters, ADA compliant"
       ]
     },

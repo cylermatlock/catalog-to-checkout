@@ -188,6 +188,7 @@ import fabNew874 from "@/assets/products/fab/10-6743-set.jpg.asset.json";
 import img_am850 from "@/assets/products/new/am850.jpg.asset.json";
 import img_amba200 from "@/assets/products/new/amba200.jpg.asset.json";
 import img_amba550 from "@/assets/products/new/amba550.jpg.asset.json";
+import img_amba234 from "@/assets/products/armedica/amba234.jpg.asset.json";
 import img_bkgr614 from "@/assets/products/new/bkgr614.jpg.asset.json";
 import img_cd5600 from "@/assets/products/new/cd5600.jpg.asset.json";
 import img_cd7107 from "@/assets/products/new/cd7107.jpg.asset.json";
@@ -20289,6 +20290,15 @@ export const productDetails: Record<string, ProductDetail> = {
     specGroups: [],
     sourceUrl: "https://www.armedicamfg.com/products/_treatment-tables/am-ba-550-treatment-table",
     seo: { title: "AM BA550 Armedica 5-Section Table | GM Therapy", description: "27\"W 5-section bar-activated table with tilt-down armrests. Call or add to quote request for pricing." },
+  },
+  "1071": {
+    productId: "1071", slug: "armedica-am-ba234-bariatric-treatment-table", tagline: "34\"W bariatric 2-section bar-activated hi-lo treatment table.",
+    overview: ["The AM-BA234 treatment table for bariatric patients is built for patient comfort and clinician convenience. Durable steel support frames and reinforced pivoting joints let this heavy-duty table accommodate up to 500 lbs."],
+    highlights: ["Bariatric 2-section top with bar-activated hi-lo control", "Load capacity: 500 lbs", "34\"W x 76\"L x 18–37\"H", "Steel base with dual foot bar control", "Lower extremity angle ranges from 0 to 75°", "34 oz heavy-duty vinyl with Permablok 3® bacterial protection", "1.5\" high density foam with rounded corners", "(4) total locking casters, ADA compliant"],
+    gallery: [{ src: img_amba234.url, alt: "AM BA234 Armedica Bariatric Treatment Table" }],
+    specGroups: [{ title: "Options", rows: [{label: "AM-17", value: "Face Plug"}, {label: "AM-91", value: "Add 1\" Extra Soft Foam"}, {label: "19859", value: "Add-on Belt & Brackets"}, {label: "SPCO", value: "Special Vinyl Color (provided by customer)"}, {label: "12088", value: "Side Panel 9 x 33.25 Perforated"}, {label: "12075", value: "Side Panel 9 x 33.25 Flat"}, {label: "SPBASE", value: "Special Base Color"}] }, { title: "Upholstery", rows: [{label: "Standard colors", value: "Imperial Blue, Blue Ridge, Forest, Black, Burgundy, Dove, Cappuccino"}] }],
+    sourceUrl: "https://www.armedicamfg.com/products/_treatment-tables/am-ba-234-treatment-table",
+    seo: { title: "AM BA234 Armedica Bariatric Treatment Table | GM Therapy", description: "34\"W bariatric 2-section bar-activated hi-lo treatment table, 500 lb capacity. Call or add to quote request for pricing." },
   },
   "865": {
     productId: "865", slug: "bodykore-gr614-seated-leg-press", tagline: "Commercial selectorized seated leg press with calf extension.",

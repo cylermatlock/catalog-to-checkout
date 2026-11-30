@@ -178,6 +178,7 @@ import fabNew874 from "@/assets/products/fab/10-6743-set.jpg.asset.json";
 import img_am850 from "@/assets/products/new/am850.jpg.asset.json";
 import img_amba200 from "@/assets/products/new/amba200.jpg.asset.json";
 import img_amba550 from "@/assets/products/new/amba550.jpg.asset.json";
+import img_amba234 from "@/assets/products/armedica/amba234.jpg.asset.json";
 import img_bkgr614 from "@/assets/products/new/bkgr614.jpg.asset.json";
 import img_cd5600 from "@/assets/products/new/cd5600.jpg.asset.json";
 import img_cd7107 from "@/assets/products/new/cd7107.jpg.asset.json";
@@ -407,6 +408,7 @@ export const productImages: Record<string, string> = {
   "862": img_am850.url,
   "863": img_amba200.url,
   "864": img_amba550.url,
+  "1071": img_amba234.url,
   "865": img_bkgr614.url,
   "866": img_cd5600.url,
   "867": img_cd7107.url,
