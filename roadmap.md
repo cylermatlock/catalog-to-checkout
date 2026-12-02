@@ -73,3 +73,7 @@
 ## Therm-X garments
 - [x] Add TXT TX0101, TX0102, TX0105, TX0108, TX0111, TX0112 as items 1065–1070 with official Therm-X/Mueller photos, bullet points, details pages and IFU links.
 - [x] Mirror photos, refresh quote catalog (743 products) and sitemap; 286 tests pass; pages, search and quote button verified.
+
+## FAB blood pressure cuff and hand monofilament set
+- [x] Add FAB 16-1949 and FAB 12-1662 as items 1072–1073 with photos, bullet points, details pages and quote-request option.
+- [x] Mirror photos, refresh quote catalog (746 products) and sitemap (749 URLs); 320 tests pass; pages, search and quote list verified.

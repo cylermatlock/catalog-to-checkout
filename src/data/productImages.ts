@@ -20,6 +20,8 @@ import thermx_tx0111_half_leg_boot_seated from "@/assets/products/thermx/therm-x
 import thermx_tx0112_hand_wrist from "@/assets/products/thermx/therm-x-tx0112-hand-wrist.jpg.asset.json";
 import thermx_tx0112_hand_wrist_applying from "@/assets/products/thermx/therm-x-tx0112-hand-wrist-applying.jpg.asset.json";
 import thermx_tx0112_hand_wrist_worn from "@/assets/products/thermx/therm-x-tx0112-hand-wrist-worn.jpg.asset.json";
+import fab161949 from "@/assets/products/fab/16-1949.jpg.asset.json";
+import fab121662 from "@/assets/products/fab/12-1662.jpg.asset.json";
 import driveWkaaw2b from "@/assets/products/drive/drive-wkaaw2b-walker.jpg.asset.json";
 import tms730149 from "@/assets/products/tms/tms-730149-flat-top-wedge.jpg.asset.json";
 import tmsWedges from "@/assets/products/tms/tms-naugahyde-wedges.jpg.asset.json";
@@ -234,6 +236,8 @@ export const productImages: Record<string, string> = {
   "1068": thermx_tx0108_hip.url,
   "1069": thermx_tx0111_half_leg_boot.url,
   "1070": thermx_tx0112_hand_wrist.url,
+  "1072": fab161949.url,
+  "1073": fab121662.url,
   "1064": driveWkaaw2b.url,
   "1056": tms730149.url,
   "1057": tmsWedges.url,

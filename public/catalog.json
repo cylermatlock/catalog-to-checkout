@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T21:29:43.232Z",
+  "generatedAt": "2026-12-02T21:33:07.008Z",
   "products": [
     {
       "id": "1065",
@@ -143,6 +143,51 @@
         "Ripstop nylon inner face with waterproof backing prevents mold and mildew after cleaning",
         "Bilateral, one size fits most — no need to buy lefts and rights",
         "High-end Velcro made to last the life of the garment"
+      ]
+    },
+    {
+      "id": "1072",
+      "sku": "FAB 16-1949",
+      "aliasSkus": [],
+      "name": "LINE2design Aneroid Sphygmomanometer — Adult, Black",
+      "brand": "Fabrication Enterprises",
+      "category": "Clinical Supplies",
+      "subcategory": "Diagnostics",
+      "condition": "new",
+      "image": "/catalog-assets/22bda541-7910-426d-a734-7f10899d60dc/16-1949.jpg",
+      "images": [
+        "/catalog-assets/22bda541-7910-426d-a734-7f10899d60dc/16-1949.jpg"
+      ],
+      "description": [
+        "Manual aneroid sphygmomanometer with adult cuff",
+        "Easy-to-read aneroid gauge with aluminum alloy manometer",
+        "No-needle-stop gauge registers the actual pressure reading",
+        "Adjustable black Velcro cuff",
+        "Metal inflation valve for controlled air release",
+        "Includes matching black zippered carrying case"
+      ]
+    },
+    {
+      "id": "1073",
+      "sku": "FAB 12-1662",
+      "aliasSkus": [],
+      "name": "Baseline Tactile Monofilament — 5-Piece Hand Set",
+      "brand": "Fabrication Enterprises",
+      "category": "Clinical Supplies",
+      "subcategory": "Diagnostics",
+      "condition": "new",
+      "image": "/catalog-assets/4d2264ce-7bd7-4ad5-b4e6-64a2c61051f1/12-1662.jpg",
+      "images": [
+        "/catalog-assets/4d2264ce-7bd7-4ad5-b4e6-64a2c61051f1/12-1662.jpg"
+      ],
+      "description": [
+        "Five-piece tactile monofilament set for hand evaluation",
+        "Measures cutaneous sensory perception threshold",
+        "Evaluator sizes: 2.83, 3.61, 4.31, 4.56 and 6.65",
+        "Target forces: 0.07, 0.4, 2, 4 and 300 grams",
+        "Each monofilament represents a unique amount of force",
+        "Semmes-Weinstein type sensory evaluators",
+        "Includes fitted protective case for storage and transport"
       ]
     },
     {

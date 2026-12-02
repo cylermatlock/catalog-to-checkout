@@ -17,6 +17,8 @@ import thermx_tx0111_half_leg_boot_seated from "@/assets/products/thermx/therm-x
 import thermx_tx0112_hand_wrist from "@/assets/products/thermx/therm-x-tx0112-hand-wrist.jpg.asset.json";
 import thermx_tx0112_hand_wrist_applying from "@/assets/products/thermx/therm-x-tx0112-hand-wrist-applying.jpg.asset.json";
 import thermx_tx0112_hand_wrist_worn from "@/assets/products/thermx/therm-x-tx0112-hand-wrist-worn.jpg.asset.json";
+import fab161949 from "@/assets/products/fab/16-1949.jpg.asset.json";
+import fab121662 from "@/assets/products/fab/12-1662.jpg.asset.json";
 import driveWkaaw2b from "@/assets/products/drive/drive-wkaaw2b-walker.jpg.asset.json";
 import tms730149 from "@/assets/products/tms/tms-730149-flat-top-wedge.jpg.asset.json";
 import tmsWedges from "@/assets/products/tms/tms-naugahyde-wedges.jpg.asset.json";
@@ -350,6 +352,28 @@ export const productDetails: Record<string, ProductDetail> = {
     specSheetTitle: "Instructions for Use",
     sourceUrl: "https://www.muellersportsmed.com/b2c-us/en/Open-Catalogue/By-Body-Part/Shoulder-Braces-%26-Support/Therm-X-Garment-Durable/p/TX0112",
     seo: { title: "Therm-X Hand/Wrist Garment (Durable) — TXT TX0112 | GM Therapy", description: "Durable, bilateral Therm-X hand and wrist garment for cold, heat, contrast and compression therapy. Call or add to quote request for pricing." },
+  },
+  "1072": {
+    productId: "1072", slug: "line2design-aneroid-sphygmomanometer-adult-black",
+    tagline: "Manual aneroid blood pressure unit with an adult black cuff and matching carrying case.",
+    overview: ["The LINE2design adult blood pressure unit combines a manual aneroid sphygmomanometer, adjustable Velcro cuff and inflation system for routine blood pressure measurement. Its easy-to-read gauge uses an aluminum alloy manometer, while the metal inflation valve provides controlled air release.", "The black adult cuff and gauge pack into the included matching zippered carrying case for storage and transport."],
+    highlights: ["Manual aneroid sphygmomanometer with adult cuff", "Easy-to-read aneroid gauge with aluminum alloy manometer", "No-needle-stop gauge registers the actual pressure reading", "Adjustable black Velcro cuff", "Metal inflation valve for controlled air release", "Includes matching black zippered carrying case"],
+    gallery: [{ src: fab161949.url, alt: "LINE2design adult black aneroid sphygmomanometer with cuff and carrying case — FAB 16-1949" }],
+    specGroups: [{ title: "Specifications", rows: [{ label: "SKU", value: "FAB 16-1949" }, { label: "Manufacturer model", value: "16-1949" }, { label: "Brand", value: "LINE2design" }, { label: "Cuff size", value: "Adult" }, { label: "Color", value: "Black" }, { label: "Gauge", value: "Aneroid, aluminum alloy manometer" }, { label: "Inflation", value: "Manual bulb with metal inflation valve" }, { label: "Included", value: "Adult cuff, gauge, inflation system and matching carrying case" }] }],
+    sourceUrl: "https://www.medequipdepot.com/products/16-1949-fabrication-enterprises-inc-blood-pressure-cuffs-adult-black.html",
+    seo: { title: "LINE2design Adult Black Aneroid Sphygmomanometer — FAB 16-1949 | GM Therapy", description: "Manual LINE2design aneroid blood pressure unit with adult black cuff and carrying case. Call or add to quote request for pricing." },
+  },
+  "1073": {
+    productId: "1073", slug: "baseline-tactile-monofilament-5-piece-hand-set",
+    tagline: "Five Semmes-Weinstein type tactile monofilaments for hand sensory evaluation.",
+    overview: ["The Baseline Tactile five-piece hand set is used to measure cutaneous sensory perception threshold. Each monofilament represents a unique amount of force for sensory evaluation of the hand.", "The set includes evaluator sizes 2.83, 3.61, 4.31, 4.56 and 6.65, with target forces of 0.07, 0.4, 2, 4 and 300 grams. A fitted protective case keeps the five evaluators together for safe storage and transport."],
+    highlights: ["Five-piece tactile monofilament set for hand evaluation", "Measures cutaneous sensory perception threshold", "Evaluator sizes: 2.83, 3.61, 4.31, 4.56 and 6.65", "Target forces: 0.07, 0.4, 2, 4 and 300 grams", "Each monofilament represents a unique amount of force", "Semmes-Weinstein type sensory evaluators", "Includes fitted protective case for storage and transport"],
+    gallery: [{ src: fab121662.url, alt: "Baseline Tactile five-piece hand monofilament set in protective case — FAB 12-1662" }],
+    specGroups: [{ title: "Set Contents", rows: [{ label: "12-1643", value: "2.83 evaluator — 0.07 gram target force" }, { label: "12-1645", value: "3.61 evaluator — 0.4 gram target force" }, { label: "12-1649", value: "4.31 evaluator — 2 gram target force" }, { label: "12-1650", value: "4.56 evaluator — 4 gram target force" }, { label: "12-1659", value: "6.65 evaluator — 300 gram target force" }] }, { title: "Specifications", rows: [{ label: "SKU", value: "FAB 12-1662" }, { label: "Manufacturer model", value: "12-1662" }, { label: "Brand", value: "Baseline Tactile" }, { label: "Application", value: "Hand monofilament sensory test set" }, { label: "Quantity", value: "5 evaluators per set" }, { label: "Dimensions", value: "8\" x 0.4\" x 6\"" }, { label: "Included", value: "Fitted protective case" }] }],
+    specSheetUrl: "https://www.fab-ent.com/MEDIA/40_SELL_SHEET/CLINICALMONOFILAMENTS_SELLSHEET_NONPRICED_V1118.PDF",
+    specSheetTitle: "Clinical Monofilaments Sell Sheet",
+    sourceUrl: "https://www.fab-ent.com/evaluation/sensation/baseline-tactile-monofilaments/",
+    seo: { title: "Baseline Tactile 5-Piece Hand Monofilament Set — FAB 12-1662 | GM Therapy", description: "Five-piece Baseline Tactile monofilament hand set with protective case. Call or add to quote request for pricing." },
   },
   "1064": {
     productId: "1064", slug: "probasics-aluminum-2-button-walker-wheels-adult",
