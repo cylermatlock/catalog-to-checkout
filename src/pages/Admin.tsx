@@ -38,6 +38,7 @@ import {
 } from "@/components/ui/dialog";
 import { toast } from "sonner";
 import { LogOut, RefreshCw, Mail, FileText, AlertCircle } from "lucide-react";
+import { quoteContactLocation } from "@/lib/quoteRequest";
 
 interface QuoteRequest {
   id: string;
@@ -47,6 +48,9 @@ interface QuoteRequest {
   phone: string;
   company: string | null;
   address: string | null;
+  city: string | null;
+  state: string | null;
+  zip: string | null;
   notes: string | null;
   items: any;
 }
@@ -394,6 +398,9 @@ const Admin = () => {
                 <Field label="Phone" value={openQuote.phone} />
               </div>
               {openQuote.address && <Field label="Address" value={openQuote.address} />}
+              {quoteContactLocation(openQuote) && (
+                <Field label="City / State / ZIP" value={quoteContactLocation(openQuote)!} />
+              )}
               {openQuote.notes && <Field label="Notes" value={openQuote.notes} />}
               <div>
                 <div className="text-xs uppercase text-muted-foreground mb-2">Items</div>

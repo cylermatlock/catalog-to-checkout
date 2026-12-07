@@ -8,6 +8,13 @@
       "when": 1796073620248,
       "tag": "0000_validate_quote_request_inserts",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796670098785,
+      "tag": "0001_add_quote_request_city_state_zip",
+      "breakpoints": true
     }
   ]
 }

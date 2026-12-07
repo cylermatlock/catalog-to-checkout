@@ -11,7 +11,7 @@ describe("Requested FAB diagnostic products", () => {
     const matches = products.filter((product) => product.sku === "FAB 16-1949");
     expect(matches).toHaveLength(1);
     expect(matches[0]?.id).toBe("1072");
-    expect(matches[0]?.name).toBe("LINE2design Aneroid Sphygmomanometer — Adult, Black");
+    expect(matches[0]?.name).toBe("SPHYGMOMANOMETER — ADULT, BLACK");
     expect(matches[0]?.bsw).not.toBe(true);
   });
 

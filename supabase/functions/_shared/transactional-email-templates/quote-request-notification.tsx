@@ -28,9 +28,17 @@ interface QuoteRequestNotificationProps {
   phone?: string
   company?: string | null
   address?: string | null
+  city?: string | null
+  state?: string | null
+  zip?: string | null
   notes?: string | null
   items?: QuoteItem[]
   submittedAt?: string
+}
+
+const formatLocation = (city?: string | null, state?: string | null, zip?: string | null) => {
+  const cityState = [city?.trim(), state?.trim()].filter(Boolean).join(', ')
+  return [cityState, zip?.trim()].filter(Boolean).join(' ').trim() || null
 }
 
 const QuoteRequestNotificationEmail = ({
@@ -39,11 +47,15 @@ const QuoteRequestNotificationEmail = ({
   phone = '',
   company,
   address,
+  city,
+  state,
+  zip,
   notes,
   items = [],
   submittedAt,
 }: QuoteRequestNotificationProps) => {
   const totalQty = items.reduce((sum, i) => sum + (i.quantity ?? 0), 0)
+  const location = formatLocation(city, state, zip)
   return (
     <Html lang="en" dir="ltr">
       <Head />
@@ -62,6 +74,7 @@ const QuoteRequestNotificationEmail = ({
             <Text style={row}><strong>Phone:</strong> {phone}</Text>
             {company && <Text style={row}><strong>Company:</strong> {company}</Text>}
             {address && <Text style={row}><strong>Shipping address:</strong> {address}</Text>}
+            {location && <Text style={row}><strong>City / State / ZIP:</strong> {location}</Text>}
             {notes && <Text style={row}><strong>Notes:</strong> {notes}</Text>}
             {submittedAt && (
               <Text style={meta}>Submitted: {submittedAt}</Text>
@@ -108,7 +121,10 @@ export const template = {
     email: 'jane@example.com',
     phone: '555-123-4567',
     company: 'Acme Clinic',
-    address: '123 Main St, Dallas, TX',
+    address: '123 Main St',
+    city: 'Dallas',
+    state: 'TX',
+    zip: '75201',
     notes: 'Please include pricing on bulk orders.',
     submittedAt: new Date().toISOString(),
     items: [

@@ -9,6 +9,13 @@ import { productImages } from "@/data/productImages";
 import { Minus, Plus, Trash2, ShoppingCart, ArrowLeft, CheckCircle2 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
+import {
+  EMPTY_QUOTE_CONTACT_FORM,
+  QUOTE_FIELD_LIMITS,
+  quoteContactPayload,
+  validateQuoteContactForm,
+  type QuoteContactForm,
+} from "@/lib/quoteRequest";
 
 type Step = "cart" | "checkout" | "success";
 
@@ -16,14 +23,7 @@ const CartDrawer = () => {
   const { items, isOpen, closeCart, updateQuantity, removeItem, clear, itemCount } = useCart();
   const [step, setStep] = useState<Step>("cart");
   const [submitting, setSubmitting] = useState(false);
-  const [form, setForm] = useState({
-    name: "",
-    email: "",
-    phone: "",
-    company: "",
-    address: "",
-    notes: "",
-  });
+  const [form, setForm] = useState<QuoteContactForm>(EMPTY_QUOTE_CONTACT_FORM);
 
   const handleClose = (open: boolean) => {
     if (!open) {
@@ -35,8 +35,9 @@ const CartDrawer = () => {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!form.name.trim() || !form.email.trim() || !form.phone.trim()) {
-      toast.error("Please fill in name, email, and phone.");
+    const invalid = validateQuoteContactForm(form);
+    if (invalid) {
+      toast.error(invalid);
       return;
     }
     setSubmitting(true);
@@ -49,14 +50,10 @@ const CartDrawer = () => {
         quantity: i.quantity,
         price: i.product.price ?? null,
       }));
+      const contact = quoteContactPayload(form);
       const { error } = await supabase.from("quote_requests").insert({
         id: requestId,
-        name: form.name.trim(),
-        email: form.email.trim(),
-        phone: form.phone.trim(),
-        company: form.company.trim() || null,
-        address: form.address.trim() || null,
-        notes: form.notes.trim() || null,
+        ...contact,
         items: itemsPayload,
       });
       if (error) throw error;
@@ -68,12 +65,7 @@ const CartDrawer = () => {
             templateName: "quote-request-notification",
             idempotencyKey: `quote-request-${requestId}`,
             templateData: {
-              name: form.name.trim(),
-              email: form.email.trim(),
-              phone: form.phone.trim(),
-              company: form.company.trim() || null,
-              address: form.address.trim() || null,
-              notes: form.notes.trim() || null,
+              ...contact,
               items: itemsPayload,
               submittedAt: new Date().toISOString(),
             },
@@ -82,7 +74,7 @@ const CartDrawer = () => {
         .catch((err) => console.error("Notification email failed:", err));
 
       clear();
-      setForm({ name: "", email: "", phone: "", company: "", address: "", notes: "" });
+      setForm(EMPTY_QUOTE_CONTACT_FORM);
       setStep("success");
     } catch (err) {
       console.error(err);
@@ -249,6 +241,38 @@ const CartDrawer = () => {
                   value={form.address}
                   onChange={(e) => setForm({ ...form, address: e.target.value })}
                 />
+              </div>
+              <div className="grid grid-cols-2 gap-3">
+                <div className="col-span-2">
+                  <Label htmlFor="city">City</Label>
+                  <Input
+                    id="city"
+                    maxLength={QUOTE_FIELD_LIMITS.city}
+                    value={form.city}
+                    onChange={(e) => setForm({ ...form, city: e.target.value })}
+                  />
+                </div>
+                <div>
+                  <Label htmlFor="state">State</Label>
+                  <Input
+                    id="state"
+                    maxLength={QUOTE_FIELD_LIMITS.state}
+                    placeholder="TX"
+                    value={form.state}
+                    onChange={(e) => setForm({ ...form, state: e.target.value })}
+                  />
+                </div>
+                <div>
+                  <Label htmlFor="zip">ZIP</Label>
+                  <Input
+                    id="zip"
+                    inputMode="text"
+                    maxLength={QUOTE_FIELD_LIMITS.zip}
+                    placeholder="75201"
+                    value={form.zip}
+                    onChange={(e) => setForm({ ...form, zip: e.target.value })}
+                  />
+                </div>
               </div>
               <div>
                 <Label htmlFor="notes">Notes</Label>
