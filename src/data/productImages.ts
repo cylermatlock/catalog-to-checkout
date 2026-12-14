@@ -53,6 +53,8 @@ import tko8ar_2 from "@/assets/products/tko/tko-8ar-2.jpg.asset.json";
 import tko8ar_3 from "@/assets/products/tko/tko-8ar-3.jpg.asset.json";
 import tko8ar_4 from "@/assets/products/tko/tko-8ar-4.jpg.asset.json";
 import tko99accP from "@/assets/products/tko/tko-99acc-p-on-921hr.jpg.asset.json";
+import tko284wa1 from "@/assets/products/tko/tko-284wa-1.jpg.asset.json";
+import tko284wa2 from "@/assets/products/tko/tko-284wa-2.jpg.asset.json";
 import tko804rxA10_1 from "@/assets/products/tko/tko-804rx-a10-1.jpg.asset.json";
 import tko804rxA10_2 from "@/assets/products/tko/tko-804rx-a10-2.jpg.asset.json";
 import tko8060ft_1 from "@/assets/products/tko/tko-8060ft-bk-1.jpg.asset.json";
@@ -332,6 +334,7 @@ export const productImages: Record<string, string> = {
   "1042": tko857kbv5.url,
   "1043": tko8ar_1.url,
   "1044": tko99accP.url,
+  "1076": tko284wa1.url,
   "987": ader987_1.url,
   "969": matrixBooster969.url,
   "964": clinicalMatrix964.url,

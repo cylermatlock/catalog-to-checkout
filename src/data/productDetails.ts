@@ -50,6 +50,8 @@ import tko8ar_2 from "@/assets/products/tko/tko-8ar-2.jpg.asset.json";
 import tko8ar_3 from "@/assets/products/tko/tko-8ar-3.jpg.asset.json";
 import tko8ar_4 from "@/assets/products/tko/tko-8ar-4.jpg.asset.json";
 import tko99accP from "@/assets/products/tko/tko-99acc-p-on-921hr.jpg.asset.json";
+import tko284wa1 from "@/assets/products/tko/tko-284wa-1.jpg.asset.json";
+import tko284wa2 from "@/assets/products/tko/tko-284wa-2.jpg.asset.json";
 import tko804rxA10_1 from "@/assets/products/tko/tko-804rx-a10-1.jpg.asset.json";
 import tko804rxA10_2 from "@/assets/products/tko/tko-804rx-a10-2.jpg.asset.json";
 import tko8060ft_1 from "@/assets/products/tko/tko-8060ft-bk-1.jpg.asset.json";
@@ -802,6 +804,16 @@ export const productDetails: Record<string, ProductDetail> = {
     specSheetTitle: "TKO AirRaid Rower Sell Sheet",
     sourceUrl: "https://www.tkostrength.com/products/tko-airraid-rower",
     seo: { title: "TKO 8AR AirRaid Rower | GM Therapy", description: "TKO AirRaid commercial air rower with 10-level damper, performance console and Bluetooth FTMS. Call or add to quote request for pricing." },
+  },
+  "1076": {
+    productId: "1076", slug: "tko-suspension-trainer-wall-mount-bracket",
+    tagline: "Heavy-duty steel wall anchor for suspension trainers and resistance bands.",
+    overview: ["The TKO Suspension Trainer Wall Mount Bracket gives suspension trainers a secure anchor point for a wide range of exercises. It's made from heavy-duty steel with a durable black powder-coat finish and suits both home and commercial gyms."],
+    highlights: ["Secure wall anchor point for suspension trainers", "Also works with resistance bands and other fitness equipment", "Heavy-duty steel construction", "Durable black powder-coat finish", "Easy installation — hardware and clear instructions included", "Space-saving solution for maximizing workout areas", "Suitable for home and commercial gyms", "Suspension trainer sold separately"],
+    gallery: [{ src: tko284wa1.url, alt: "TKO 284WA suspension trainer wall mount bracket" }, { src: tko284wa2.url, alt: "TKO 284WA wall mount bracket with a suspension trainer attached" }],
+    specGroups: [{ title: "Specifications", rows: [{ label: "SKU", value: "TKO 284WA" }, { label: "Material", value: "Heavy-duty steel, black powder coat" }, { label: "Includes", value: "Mounting hardware and instructions" }] }],
+    sourceUrl: "https://www.tkostrength.com/products/tko-suspension-trainer-wall-mount-bracket",
+    seo: { title: "TKO 284WA Suspension Trainer Wall Mount Bracket | GM Therapy", description: "Heavy-duty steel wall anchor for suspension trainers and bands. Call or add to quote request for pricing." },
   },
   "1044": {
     productId: "1044", slug: "tko-landmine-pivot-attachment",

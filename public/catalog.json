@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:03:32.490Z",
+  "generatedAt": "2026-12-14T16:09:13.410Z",
   "products": [
     {
       "id": "1074",
@@ -10392,6 +10392,28 @@
         "Saves floor space",
         "Powder-coated steel",
         "Holds multiple pairs of dumbbells"
+      ]
+    },
+    {
+      "id": "1076",
+      "sku": "TKO 284WA",
+      "aliasSkus": [],
+      "name": "TKO Suspension Trainer Wall Mount Bracket",
+      "brand": "TKO",
+      "category": "Strength Equipment",
+      "subcategory": "Functional Fitness",
+      "condition": "new",
+      "image": "/catalog-assets/501209cb-6cd5-4190-935b-b1c801238dd1/tko-284wa-1.jpg",
+      "images": [
+        "/catalog-assets/501209cb-6cd5-4190-935b-b1c801238dd1/tko-284wa-1.jpg"
+      ],
+      "description": [
+        "Wall-mounted anchor point for suspension trainers",
+        "Also anchors resistance bands and other fitness equipment",
+        "Heavy-duty steel construction",
+        "Durable black powder-coat finish",
+        "Mounting hardware and instructions included",
+        "Space-saving, for home and commercial gyms"
       ]
     },
     {
