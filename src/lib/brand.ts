@@ -2,6 +2,7 @@ import type { Product } from "@/data/products";
 
 // Ordered: longer/more-specific name matches first.
 const NAME_MATCHERS: { label: string; test: (n: string) => boolean }[] = [
+  { label: "TAG Fitness", test: (n) => /\btag fitness\b/i.test(n) },
   { label: "SEIRIN", test: (n) => /\bseirin\b/i.test(n) },
   { label: "Total Gym", test: (n) => /\btotal gym\b/i.test(n) },
   { label: "Biodex/Sport Medical", test: (n) => /\b(biodex|sport medical|smti)\b/i.test(n) },

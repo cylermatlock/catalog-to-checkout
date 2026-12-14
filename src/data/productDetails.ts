@@ -1,3 +1,4 @@
+import tagRckAcr45Empty from "@/assets/products/tag/tag-rck-acr45-empty.jpg.asset.json";
 import tms730400_002 from "@/assets/products/tms/tms-730400-002.jpg.asset.json";
 import thermx_garment_inner_face from "@/assets/products/thermx/therm-x-garment-inner-face.jpg.asset.json";
 import thermx_tx0101_shoulder from "@/assets/products/thermx/therm-x-tx0101-shoulder.jpg.asset.json";
@@ -281,6 +282,21 @@ export interface ProductDetail {
 }
 
 export const productDetails: Record<string, ProductDetail> = {
+  "1074": {
+    productId: "1074", slug: "tag-fitness-large-storage-unit",
+    tagline: "Heavy-duty multi-accessory storage with mat, ball, band and mobile-device organization.",
+    overview: ["The TAG Fitness Large Storage Unit brings several training-accessory storage options into one black steel unit. Heavy-duty trays use 3\" x 2\", 14-gauge steel tubing, with dedicated storage for mats, stability balls, medicine balls, ballistic balls, wall balls, stretch cords and bands.", "The mat rack holds up to 10 mats with grommets spaced 19.5\" on center, and the integrated tablet/phone holder lets users follow workouts at the rack. This listing is for the Large Storage Unit only. Accessories are not included and are sold separately."],
+    highlights: ["Heavy-duty trays made with 3\" x 2\", 14-gauge steel tubing", "Multiple storage options for training accessories", "Hooks for stretch cords and bands", "Tablet/phone holder for following workouts", "Mat rack holds up to 10 mats with grommets 19.5\" on center", "Top stability-ball tray and medicine/ballistic/wall-ball holder", "83\" W x 79\" H x 35\" D; 525 lbs", "Black finish", "Accessories not included — sold separately"],
+    gallery: [{ src: tagRckAcr45Empty.url, alt: "TAG Fitness Large Storage Unit empty black rack — accessories not included" }],
+    specGroups: [
+      { title: "Specifications", rows: [{ label: "SKU", value: "FS TGF-RCK-ACR45" }, { label: "Manufacturer model", value: "RCK-ACR45" }, { label: "Brand", value: "TAG Fitness" }, { label: "Dimensions", value: "83\" W x 79\" H x 35\" D" }, { label: "Product weight", value: "525 lbs" }, { label: "Construction", value: "3\" x 2\", 14-gauge steel tubing trays" }, { label: "Mat storage", value: "Up to 10 mats; grommets 19.5\" on center" }, { label: "Color", value: "Black" }] },
+      { title: "Ordering", rows: [{ label: "Included", value: "Large Storage Unit only; accessories sold separately" }, { label: "Accessories", value: "Not included" }] },
+    ],
+    specSheetUrl: "https://tagfitness.net/wp-content/uploads/2026/04/TAG-RCK-ACR45-Spec-Sheet.pdf",
+    specSheetTitle: "TAG Fitness Product Brochure",
+    sourceUrl: "https://tagfitness.net/product/tag-large-storage-unit/",
+    seo: { title: "TAG Fitness Large Storage Unit — FS TGF-RCK-ACR45 | GM Therapy", description: "TAG Fitness Large Storage Unit for mats, balls, bands and training accessories. Accessories not included. Call or add to quote request for pricing." },
+  },
   "1065": {
     productId: "1065", slug: "therm-x-shoulder-garment-durable",
     tagline: "Durable, bilateral shoulder garment for Therm-X AT cold, heat, contrast and compression therapy.",

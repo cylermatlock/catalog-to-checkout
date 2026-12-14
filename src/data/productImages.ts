@@ -1,3 +1,4 @@
+import tagRckAcr45Empty from "@/assets/products/tag/tag-rck-acr45-empty.jpg.asset.json";
 import phsSmdc007 from "@/assets/products/phs/phs-smdc-007.jpg.asset.json";
 import tms720761_001 from "@/assets/products/tms/tms-720761-001.jpg.asset.json";
 import tmsElectricMat from "@/assets/products/tms/tms-electric-hilo-mat-table.jpg.asset.json";
@@ -230,6 +231,7 @@ const productAsset = (path: string) => `/assets/products/${path}`;
 
 // Map product IDs to their images
 export const productImages: Record<string, string> = {
+  "1074": tagRckAcr45Empty.url,
   "1065": thermx_tx0101_shoulder.url,
   "1066": thermx_tx0102_knee.url,
   "1067": thermx_tx0105_back.url,

@@ -77,3 +77,7 @@
 ## FAB blood pressure cuff and hand monofilament set
 - [x] Add FAB 16-1949 and FAB 12-1662 as items 1072–1073 with photos, bullet points, details pages and quote-request option.
 - [x] Mirror photos, refresh quote catalog (746 products) and sitemap (749 URLs); 320 tests pass; pages, search and quote list verified.
+
+## TAG Fitness Large Storage Unit
+- [x] Add FS TGF-RCK-ACR45 as item 1074 with official empty-rack photo, bullet points, details page and explicit accessories-not-included note.
+- [x] Mirror photo, refresh quote catalog (747 products) and sitemap (750 URLs); 329 tests pass; page, SKU search and quote list verified.
