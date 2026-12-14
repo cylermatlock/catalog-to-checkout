@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:49:55.856Z",
+  "generatedAt": "2026-12-14T16:03:32.490Z",
   "products": [
     {
       "id": "1074",
@@ -7633,6 +7633,30 @@
         "Head +45° to -90°, lower extremity 0–78°, armrests +45° to -90°",
         "500 lb load capacity",
         "(4) total locking casters, ADA compliant"
+      ]
+    },
+    {
+      "id": "1075",
+      "sku": "AM 368",
+      "aliasSkus": [],
+      "name": "Armedica AM-368 Super Bariatric 3-Section Treatment Table — 36\" Wide",
+      "brand": "Armedica",
+      "category": "Rehab Furniture",
+      "subcategory": "Hi-Lo Tables",
+      "condition": "new",
+      "image": "/catalog-assets/7942aae2-e4f1-4c47-918a-6f5fbbf96b4f/am368.jpg",
+      "images": [
+        "/catalog-assets/7942aae2-e4f1-4c47-918a-6f5fbbf96b4f/am368.jpg"
+      ],
+      "description": [
+        "3-section super bariatric top",
+        "Load capacity: 800 lbs",
+        "36\"W x 76\"L x 18–37\"H",
+        "Single foot pedal hi-lo control",
+        "Head section +40° to 90°, lower extremity 0 to 70°",
+        "34 oz heavy-duty vinyl with Permablok 3® bacterial protection",
+        "1.5\" high density foam, rounded corners",
+        "(4) total locking swivel casters, ADA compliant"
       ]
     },
     {
