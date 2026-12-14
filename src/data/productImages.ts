@@ -233,6 +233,21 @@ import rppM50dw from "@/assets/products/rpp/rpp-m50-dw.jpg.asset.json";
 const productAsset = (path: string) => `/assets/products/${path}`;
 
 // Map product IDs to their images
+import aderVinylKb5 from "@/assets/products/ader/vinyl-kettlebell-5lb.jpg.asset.json";
+import aderVinylKb10 from "@/assets/products/ader/vinyl-kettlebell-10lb.jpg.asset.json";
+import aderVinylKb15 from "@/assets/products/ader/vinyl-kettlebell-15lb.jpg.asset.json";
+import aderVinylKb20 from "@/assets/products/ader/vinyl-kettlebell-20lb.jpg.asset.json";
+import aderVinylKb25 from "@/assets/products/ader/vinyl-kettlebell-25lb.jpg.asset.json";
+import aderVinylKb30 from "@/assets/products/ader/vinyl-kettlebell-30lb.jpg.asset.json";
+import aderVinylKb35 from "@/assets/products/ader/vinyl-kettlebell-35lb.jpg.asset.json";
+import aderVinylKb40 from "@/assets/products/ader/vinyl-kettlebell-40lb.jpg.asset.json";
+import aderVinylKb45 from "@/assets/products/ader/vinyl-kettlebell-45lb.jpg.asset.json";
+import aderVinylKb50 from "@/assets/products/ader/vinyl-kettlebell-50lb.jpg.asset.json";
+import aderVinylKb8 from "@/assets/products/ader/vinyl-kettlebell-8lb.jpg.asset.json";
+import aderVinylKb12 from "@/assets/products/ader/vinyl-kettlebell-12lb.jpg.asset.json";
+import aderVinylKb18 from "@/assets/products/ader/vinyl-kettlebell-18lb.jpg.asset.json";
+import aderVinylKbGroup from "@/assets/products/ader/vinyl-kettlebells-group.jpg.asset.json";
+
 export const productImages: Record<string, string> = {
   "1074": tagRckAcr45Empty.url,
   "1065": thermx_tx0101_shoulder.url,
@@ -399,6 +414,21 @@ export const productImages: Record<string, string> = {
   "872": fabNew872.url,
   "873": fabNew873.url,
   "874": fabNew874.url,
+
+  // Ader vinyl kettlebells (recreated single-size photos; group photo where size not pictured)
+  "1077": aderVinylKb5.url,
+  "1078": aderVinylKb8.url,
+  "1079": aderVinylKb10.url,
+  "1080": aderVinylKb12.url,
+  "1081": aderVinylKb15.url,
+  "1082": aderVinylKb18.url,
+  "1083": aderVinylKb20.url,
+  "1084": aderVinylKb25.url,
+  "1085": aderVinylKb30.url,
+  "1086": aderVinylKb35.url,
+  "1087": aderVinylKb40.url,
+  "1088": aderVinylKb45.url,
+  "1089": aderVinylKb50.url,
 
   // Shared user-supplied Ader rubber dumbbell range photo
   "842": aderRubberDumbbells.url,

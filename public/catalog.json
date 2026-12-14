@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:09:13.410Z",
+  "generatedAt": "2026-12-14T16:23:17.544Z",
   "products": [
     {
       "id": "1074",
@@ -769,6 +769,318 @@
         "Coating reduces the potential for floor scratching",
         "Marked in both pounds and kilograms",
         "Latex free"
+      ]
+    },
+    {
+      "id": "1077",
+      "sku": "ASG 112-005V",
+      "aliasSkus": [],
+      "name": "Ader Vinyl Kettlebell — 5 lb",
+      "brand": "Ader Sporting Goods",
+      "category": "Strength Equipment",
+      "subcategory": "Kettlebells",
+      "condition": "new",
+      "image": "/catalog-assets/ee68ca7a-4024-45b7-821a-2300eeee4800/vinyl-kettlebell-5lb.jpg",
+      "images": [
+        "/catalog-assets/ee68ca7a-4024-45b7-821a-2300eeee4800/vinyl-kettlebell-5lb.jpg"
+      ],
+      "description": [
+        "5 lb vinyl kettlebell — teal green color-coded",
+        "Fully cast iron, no welding",
+        "Black hammertone paint handle",
+        "Vinyl-dipped for a thick, durable rubberized coating",
+        "Color-coded by weight",
+        "Easy on your floors",
+        "Not slick or slippery",
+        "Sold individually"
+      ]
+    },
+    {
+      "id": "1078",
+      "sku": "ASG 112-008V",
+      "aliasSkus": [],
+      "name": "Ader Vinyl Kettlebell — 8 lb",
+      "brand": "Ader Sporting Goods",
+      "category": "Strength Equipment",
+      "subcategory": "Kettlebells",
+      "condition": "new",
+      "image": "/catalog-assets/e187e201-a092-44cb-8cb7-ea27af39793d/vinyl-kettlebell-8lb.jpg",
+      "images": [
+        "/catalog-assets/e187e201-a092-44cb-8cb7-ea27af39793d/vinyl-kettlebell-8lb.jpg"
+      ],
+      "description": [
+        "8 lb vinyl kettlebell — yellow color-coded",
+        "Fully cast iron, no welding",
+        "Black hammertone paint handle",
+        "Vinyl-dipped for a thick, durable rubberized coating",
+        "Color-coded by weight",
+        "Easy on your floors",
+        "Not slick or slippery",
+        "Sold individually"
+      ]
+    },
+    {
+      "id": "1079",
+      "sku": "ASG 112-010V",
+      "aliasSkus": [],
+      "name": "Ader Vinyl Kettlebell — 10 lb",
+      "brand": "Ader Sporting Goods",
+      "category": "Strength Equipment",
+      "subcategory": "Kettlebells",
+      "condition": "new",
+      "image": "/catalog-assets/ffe6c052-f1e4-4978-8bbb-969796bcf2d6/vinyl-kettlebell-10lb.jpg",
+      "images": [
+        "/catalog-assets/ffe6c052-f1e4-4978-8bbb-969796bcf2d6/vinyl-kettlebell-10lb.jpg"
+      ],
+      "description": [
+        "10 lb vinyl kettlebell — dark green color-coded",
+        "Fully cast iron, no welding",
+        "Black hammertone paint handle",
+        "Vinyl-dipped for a thick, durable rubberized coating",
+        "Color-coded by weight",
+        "Easy on your floors",
+        "Not slick or slippery",
+        "Sold individually"
+      ]
+    },
+    {
+      "id": "1080",
+      "sku": "ASG 112-012V",
+      "aliasSkus": [],
+      "name": "Ader Vinyl Kettlebell — 12 lb",
+      "brand": "Ader Sporting Goods",
+      "category": "Strength Equipment",
+      "subcategory": "Kettlebells",
+      "condition": "new",
+      "image": "/catalog-assets/c61e5234-c849-4a9e-8c8f-aee9c8a3c45e/vinyl-kettlebell-12lb.jpg",
+      "images": [
+        "/catalog-assets/c61e5234-c849-4a9e-8c8f-aee9c8a3c45e/vinyl-kettlebell-12lb.jpg"
+      ],
+      "description": [
+        "12 lb vinyl kettlebell — red color-coded",
+        "Fully cast iron, no welding",
+        "Black hammertone paint handle",
+        "Vinyl-dipped for a thick, durable rubberized coating",
+        "Color-coded by weight",
+        "Easy on your floors",
+        "Not slick or slippery",
+        "Sold individually"
+      ]
+    },
+    {
+      "id": "1081",
+      "sku": "ASG 112-015V",
+      "aliasSkus": [],
+      "name": "Ader Vinyl Kettlebell — 15 lb",
+      "brand": "Ader Sporting Goods",
+      "category": "Strength Equipment",
+      "subcategory": "Kettlebells",
+      "condition": "new",
+      "image": "/catalog-assets/cab7bf58-cfdc-46c2-9385-f7cd8fc0336d/vinyl-kettlebell-15lb.jpg",
+      "images": [
+        "/catalog-assets/cab7bf58-cfdc-46c2-9385-f7cd8fc0336d/vinyl-kettlebell-15lb.jpg"
+      ],
+      "description": [
+        "15 lb vinyl kettlebell — royal blue color-coded",
+        "Fully cast iron, no welding",
+        "Black hammertone paint handle",
+        "Vinyl-dipped for a thick, durable rubberized coating",
+        "Color-coded by weight",
+        "Easy on your floors",
+        "Not slick or slippery",
+        "Sold individually"
+      ]
+    },
+    {
+      "id": "1082",
+      "sku": "ASG 112-018V",
+      "aliasSkus": [],
+      "name": "Ader Vinyl Kettlebell — 18 lb",
+      "brand": "Ader Sporting Goods",
+      "category": "Strength Equipment",
+      "subcategory": "Kettlebells",
+      "condition": "new",
+      "image": "/catalog-assets/b1ffec59-c762-43b0-b59a-1a1f2ac7d6df/vinyl-kettlebell-18lb.jpg",
+      "images": [
+        "/catalog-assets/b1ffec59-c762-43b0-b59a-1a1f2ac7d6df/vinyl-kettlebell-18lb.jpg"
+      ],
+      "description": [
+        "18 lb vinyl kettlebell — sky blue color-coded",
+        "Fully cast iron, no welding",
+        "Black hammertone paint handle",
+        "Vinyl-dipped for a thick, durable rubberized coating",
+        "Color-coded by weight",
+        "Easy on your floors",
+        "Not slick or slippery",
+        "Sold individually"
+      ]
+    },
+    {
+      "id": "1083",
+      "sku": "ASG 112-020V",
+      "aliasSkus": [],
+      "name": "Ader Vinyl Kettlebell — 20 lb",
+      "brand": "Ader Sporting Goods",
+      "category": "Strength Equipment",
+      "subcategory": "Kettlebells",
+      "condition": "new",
+      "image": "/catalog-assets/dbe3b597-6f37-41d9-b6b3-39e6ce8f2ffb/vinyl-kettlebell-20lb.jpg",
+      "images": [
+        "/catalog-assets/dbe3b597-6f37-41d9-b6b3-39e6ce8f2ffb/vinyl-kettlebell-20lb.jpg"
+      ],
+      "description": [
+        "20 lb vinyl kettlebell — purple color-coded",
+        "Fully cast iron, no welding",
+        "Black hammertone paint handle",
+        "Vinyl-dipped for a thick, durable rubberized coating",
+        "Color-coded by weight",
+        "Easy on your floors",
+        "Not slick or slippery",
+        "Sold individually"
+      ]
+    },
+    {
+      "id": "1084",
+      "sku": "ASG 112-025V",
+      "aliasSkus": [],
+      "name": "Ader Vinyl Kettlebell — 25 lb",
+      "brand": "Ader Sporting Goods",
+      "category": "Strength Equipment",
+      "subcategory": "Kettlebells",
+      "condition": "new",
+      "image": "/catalog-assets/dccb8987-1d82-4204-9adc-8a983032deb3/vinyl-kettlebell-25lb.jpg",
+      "images": [
+        "/catalog-assets/dccb8987-1d82-4204-9adc-8a983032deb3/vinyl-kettlebell-25lb.jpg"
+      ],
+      "description": [
+        "25 lb vinyl kettlebell — orange color-coded",
+        "Fully cast iron, no welding",
+        "Black hammertone paint handle",
+        "Vinyl-dipped for a thick, durable rubberized coating",
+        "Color-coded by weight",
+        "Easy on your floors",
+        "Not slick or slippery",
+        "Sold individually"
+      ]
+    },
+    {
+      "id": "1085",
+      "sku": "ASG 112-030V",
+      "aliasSkus": [],
+      "name": "Ader Vinyl Kettlebell — 30 lb",
+      "brand": "Ader Sporting Goods",
+      "category": "Strength Equipment",
+      "subcategory": "Kettlebells",
+      "condition": "new",
+      "image": "/catalog-assets/beb0c819-f4fb-4d0f-9760-6e1f50eaae8f/vinyl-kettlebell-30lb.jpg",
+      "images": [
+        "/catalog-assets/beb0c819-f4fb-4d0f-9760-6e1f50eaae8f/vinyl-kettlebell-30lb.jpg"
+      ],
+      "description": [
+        "30 lb vinyl kettlebell — light gray color-coded",
+        "Fully cast iron, no welding",
+        "Black hammertone paint handle",
+        "Vinyl-dipped for a thick, durable rubberized coating",
+        "Color-coded by weight",
+        "Easy on your floors",
+        "Not slick or slippery",
+        "Sold individually"
+      ]
+    },
+    {
+      "id": "1086",
+      "sku": "ASG 112-035V",
+      "aliasSkus": [],
+      "name": "Ader Vinyl Kettlebell — 35 lb",
+      "brand": "Ader Sporting Goods",
+      "category": "Strength Equipment",
+      "subcategory": "Kettlebells",
+      "condition": "new",
+      "image": "/catalog-assets/8c69bd89-fbce-4bf9-bf3a-af97bb7e8e11/vinyl-kettlebell-35lb.jpg",
+      "images": [
+        "/catalog-assets/8c69bd89-fbce-4bf9-bf3a-af97bb7e8e11/vinyl-kettlebell-35lb.jpg"
+      ],
+      "description": [
+        "35 lb vinyl kettlebell — black color-coded",
+        "Fully cast iron, no welding",
+        "Black hammertone paint handle",
+        "Vinyl-dipped for a thick, durable rubberized coating",
+        "Color-coded by weight",
+        "Easy on your floors",
+        "Not slick or slippery",
+        "Sold individually"
+      ]
+    },
+    {
+      "id": "1087",
+      "sku": "ASG 112-040V",
+      "aliasSkus": [],
+      "name": "Ader Vinyl Kettlebell — 40 lb",
+      "brand": "Ader Sporting Goods",
+      "category": "Strength Equipment",
+      "subcategory": "Kettlebells",
+      "condition": "new",
+      "image": "/catalog-assets/f72e89f6-40af-4742-9883-edfa2781018e/vinyl-kettlebell-40lb.jpg",
+      "images": [
+        "/catalog-assets/f72e89f6-40af-4742-9883-edfa2781018e/vinyl-kettlebell-40lb.jpg"
+      ],
+      "description": [
+        "40 lb vinyl kettlebell — royal blue color-coded",
+        "Fully cast iron, no welding",
+        "Black hammertone paint handle",
+        "Vinyl-dipped for a thick, durable rubberized coating",
+        "Color-coded by weight",
+        "Easy on your floors",
+        "Not slick or slippery",
+        "Sold individually"
+      ]
+    },
+    {
+      "id": "1088",
+      "sku": "ASG 112-045V",
+      "aliasSkus": [],
+      "name": "Ader Vinyl Kettlebell — 45 lb",
+      "brand": "Ader Sporting Goods",
+      "category": "Strength Equipment",
+      "subcategory": "Kettlebells",
+      "condition": "new",
+      "image": "/catalog-assets/ccfacd95-018a-43d1-a485-0a0182bbfcd9/vinyl-kettlebell-45lb.jpg",
+      "images": [
+        "/catalog-assets/ccfacd95-018a-43d1-a485-0a0182bbfcd9/vinyl-kettlebell-45lb.jpg"
+      ],
+      "description": [
+        "45 lb vinyl kettlebell — black color-coded",
+        "Fully cast iron, no welding",
+        "Black hammertone paint handle",
+        "Vinyl-dipped for a thick, durable rubberized coating",
+        "Color-coded by weight",
+        "Easy on your floors",
+        "Not slick or slippery",
+        "Sold individually"
+      ]
+    },
+    {
+      "id": "1089",
+      "sku": "ASG 112-050V",
+      "aliasSkus": [],
+      "name": "Ader Vinyl Kettlebell — 50 lb",
+      "brand": "Ader Sporting Goods",
+      "category": "Strength Equipment",
+      "subcategory": "Kettlebells",
+      "condition": "new",
+      "image": "/catalog-assets/2a36ebba-f48b-407a-8cbf-5aa861d6c607/vinyl-kettlebell-50lb.jpg",
+      "images": [
+        "/catalog-assets/2a36ebba-f48b-407a-8cbf-5aa861d6c607/vinyl-kettlebell-50lb.jpg"
+      ],
+      "description": [
+        "50 lb vinyl kettlebell — navy blue color-coded",
+        "Fully cast iron, no welding",
+        "Black hammertone paint handle",
+        "Vinyl-dipped for a thick, durable rubberized coating",
+        "Color-coded by weight",
+        "Easy on your floors",
+        "Not slick or slippery",
+        "Sold individually"
       ]
     },
     {
