@@ -294,12 +294,41 @@ def cutout(raw: Image.Image) -> Image.Image:
 # Used when every model drops a real part, e.g. a low carpeted platform base.
 SIZE_BOOST = {"U-GMTS-3HL.jpg": 2.2, "U-TG-5200-E2.png": 3.0, "U-AM-BA350.png": 1.8, "U-MS-32060.jpg": 1.8, "wood-treatment-table-adjustable-backrest.png": 2.2, "U-MS-TRACTION-FLEXION.png": 2.6, "U-SFP-CR800.jpg": 2.0}
 
+# Keep tall or right-reaching products below the complete logo lockup.
+TOP_SAFE_BY_NAME = {
+    "U-CD-5500.png": int(H * 0.22),
+    "U-SAA-C545R.png": int(H * 0.22),
+    "U-TT-3HL.png": int(H * 0.22),
+    "rolling-work-table.jpg": int(H * 0.22),
+}
+
 # Images where the blobby u2net model swallows background (indexes into _sessions).
-MODEL_ONLY: dict[str, list[int]] = {"U-NS-T4R.jpeg": [0], "U-NS-T4.jpg": [0], "U-SCI-SONE03.png": [0], "U-SCI-PRO1.png": [0], "U-NS-T5R.jpg": [0], "U-PB-7FT.jpg": [0], "U-MS-32060.jpg": [0], "U-SFP-CR800.jpg": [0]}
+MODEL_ONLY: dict[str, list[int]] = {
+    "U-NS-T4R.jpeg": [0],
+    "U-NS-T4.jpg": [0],
+    "U-SCI-SONE03.png": [0],
+    "U-SCI-PRO1.png": [0],
+    "U-SCI-PRO2.png": [0],
+    "U-NS-T5R.jpg": [0],
+    "U-PB-7FT.jpg": [0],
+    "U-MS-32060.jpg": [0],
+    "U-SFP-CR800.jpg": [0],
+    "U-CG-4759.jpg": [0],
+    "U-CD-5500.png": [0],
+    "U-TT-3HL.png": [0],
+    "rolling-work-table.jpg": [0],
+}
 
 FORCE_REGIONS: dict[str, list[list[tuple[int, int]]]] = {
     "U-PB-7FT.jpg": [[(150, 870), (450, 745), (1130, 1060), (1285, 1195), (1270, 1235), (890, 1600), (150, 900)], [(80, 414), (1000, 818), (1000, 852), (80, 450)]],
     "U-CLIN-7360.png": [[(243, 800), (770, 708), (1104, 1042), (1102, 1078), (468, 1308), (440, 1262), (243, 838)]],
+    # Two pale uprights and their lower crossbar support the Shuttle board.
+    # Trace each rail separately so the wall and carpet inside stay removed.
+    "U-CD-5500.png": [
+        [(995, 270), (1012, 276), (986, 384), (968, 381)],
+        [(1025, 270), (1044, 275), (1035, 384), (1017, 384)],
+        [(968, 374), (1035, 374), (1035, 391), (962, 391)],
+    ],
 }
 _CURRENT_NAME = {"name": ""}
 
@@ -371,7 +400,8 @@ def process(path: Path) -> bool:
     # piece's own shape rather than forcing a uniform footprint.
     boost = SIZE_BOOST.get(_CURRENT_NAME["name"])
     max_w = int(W * (0.84 if boost else 0.74))
-    max_h = FLOOR_CONTACT_Y - TOP_SAFE + 1
+    top_safe = TOP_SAFE_BY_NAME.get(_CURRENT_NAME["name"], TOP_SAFE)
+    max_h = FLOOR_CONTACT_Y - top_safe + 1
     ratio = min(max_w / cut.width, max_h / cut.height, boost or 1.18)
     new = cut.resize((max(1, int(cut.width * ratio)), max(1, int(cut.height * ratio))),
                      Image.LANCZOS)

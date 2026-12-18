@@ -1,5 +1,9 @@
 # Add five Ader all-black bumper plates
 
+## Pre-owned photo quality pass
+- [x] Review all 31 visible pre-owned photos against their untouched originals.
+- [x] Clean six visible photos, keep every product clear of the logo, and verify the pre-owned list.
+
 ## Pre-owned Spirit CR800
 - [x] Clean the uploaded photo, removing the truck and neighboring equipment while preserving the bike.
 - [x] Add U-SFP CR800 as item 1090, refresh the quote catalog and sitemap, and verify the pre-owned list and quote-request flow.
