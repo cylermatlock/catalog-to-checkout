@@ -292,10 +292,10 @@ def cutout(raw: Image.Image) -> Image.Image:
 
 # Per-image polygons (in source-pixel coordinates) that are always foreground.
 # Used when every model drops a real part, e.g. a low carpeted platform base.
-SIZE_BOOST = {"U-GMTS-3HL.jpg": 2.2, "U-TG-5200-E2.png": 3.0, "U-AM-BA350.png": 1.8, "U-MS-32060.jpg": 1.8, "wood-treatment-table-adjustable-backrest.png": 2.2, "U-MS-TRACTION-FLEXION.png": 2.6}
+SIZE_BOOST = {"U-GMTS-3HL.jpg": 2.2, "U-TG-5200-E2.png": 3.0, "U-AM-BA350.png": 1.8, "U-MS-32060.jpg": 1.8, "wood-treatment-table-adjustable-backrest.png": 2.2, "U-MS-TRACTION-FLEXION.png": 2.6, "U-SFP-CR800.jpg": 2.0}
 
 # Images where the blobby u2net model swallows background (indexes into _sessions).
-MODEL_ONLY: dict[str, list[int]] = {"U-NS-T4R.jpeg": [0], "U-NS-T4.jpg": [0], "U-SCI-SONE03.png": [0], "U-SCI-PRO1.png": [0], "U-NS-T5R.jpg": [0], "U-PB-7FT.jpg": [0], "U-MS-32060.jpg": [0]}
+MODEL_ONLY: dict[str, list[int]] = {"U-NS-T4R.jpeg": [0], "U-NS-T4.jpg": [0], "U-SCI-SONE03.png": [0], "U-SCI-PRO1.png": [0], "U-NS-T5R.jpg": [0], "U-PB-7FT.jpg": [0], "U-MS-32060.jpg": [0], "U-SFP-CR800.jpg": [0]}
 
 FORCE_REGIONS: dict[str, list[list[tuple[int, int]]]] = {
     "U-PB-7FT.jpg": [[(150, 870), (450, 745), (1130, 1060), (1285, 1195), (1270, 1235), (890, 1600), (150, 900)], [(80, 414), (1000, 818), (1000, 852), (80, 450)]],
@@ -306,6 +306,15 @@ _CURRENT_NAME = {"name": ""}
 
 # Source-pixel polygons of background clutter to always remove.
 ERASE_REGIONS: dict[str, list[list[tuple[int, int]]]] = {
+    # A second recumbent bike touches the CR800's left handle in the photo.
+    # Trace its outside edge so the CR800 handle and console stay untouched.
+    "U-SFP-CR800.jpg": [
+        [(0, 130), (77, 130), (77, 140), (72, 145), (68, 150),
+         (65, 160), (61, 170), (63, 180), (66, 190), (70, 200),
+         (75, 210), (78, 220), (81, 230), (83, 240), (85, 250),
+         (87, 260), (88, 270), (89, 280), (82, 290), (78, 305),
+         (78, 350), (0, 350)],
+    ],
     # other machine seat back visible behind the console
     "U-NS-T4.jpg": [[(800,340),(810,260),(900,88),(1072,78),(1070,238),(1045,240),(1028,256),(1000,284),(952,292),(926,334),(902,404),(886,470),(840,482),(803,470)]],
     "U-GMTS-3HL.jpg": [[(0, 0), (481, 0), (481, 192), (440, 184), (345, 184),

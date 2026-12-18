@@ -937,6 +937,7 @@ export const products: Product[] = [
   { id: "942", name: "Pre-Owned Whitehall Hydrocollator", category: "Modalities", subcategory: "Hydrocollator", sku: "U-WM T12", description: ["Pre-owned", "Whitehall T-12 hydrocollator", "Stationary moist heat unit", "Call or Add to Quote Request for pricing and availability"], condition: "pre-owned" },
   { id: "943", name: "Pre-owned Rolling Work Table — Adjustable Height", category: "Rehab Furniture", subcategory: "Mobile Workstations", sku: "", description: ["Pre-owned", "Mobile rolling work table", "Pneumatic height adjustment", "Locking caster wheels", "Silver finish with light gray top", "Call or Add to Quote Request for pricing and availability"], condition: "pre-owned" },
   { id: "944", name: "Pre-Owned GMTS Wood Treatment Table with Adjustable Backrest", category: "Rehab Furniture", subcategory: "Wood Treatment Tables", sku: "U-GMTS 1020-30", description: ["Pre-owned", "GMTS wood treatment table with adjustable backrest", "Nosehole", "Full laminate shelf", "Call or Add to Quote Request for pricing and availability"], condition: "pre-owned" },
+  { id: "1090", name: "Pre-owned Spirit CR800 Recumbent Bike", category: "Cardio", subcategory: "Recumbent Bikes", sku: "U-SFP CR800", description: ["Pre-owned", "Spirit CR800 recumbent bike", "Step-through frame", "Call or Add to Quote Request for pricing and availability"], condition: "pre-owned" },
 ];
 
 

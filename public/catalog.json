@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:23:17.544Z",
+  "generatedAt": "2026-12-18T15:11:00.380Z",
   "products": [
     {
       "id": "1074",
@@ -16918,6 +16918,26 @@
         "GMTS wood treatment table with adjustable backrest",
         "Nosehole",
         "Full laminate shelf",
+        "Call or Add to Quote Request for pricing and availability"
+      ]
+    },
+    {
+      "id": "1090",
+      "sku": "U-SFP CR800",
+      "aliasSkus": [],
+      "name": "Pre-owned Spirit CR800 Recumbent Bike",
+      "brand": "Spirit Fitness",
+      "category": "Cardio",
+      "subcategory": "Recumbent Bikes",
+      "condition": "pre-owned",
+      "image": "/assets/products/used/U-SFP-CR800.jpg",
+      "images": [
+        "/assets/products/used/U-SFP-CR800.jpg"
+      ],
+      "description": [
+        "Pre-owned",
+        "Spirit CR800 recumbent bike",
+        "Step-through frame",
         "Call or Add to Quote Request for pricing and availability"
       ]
     }

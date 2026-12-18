@@ -1,5 +1,9 @@
 # Add five Ader all-black bumper plates
 
+## Pre-owned Spirit CR800
+- [x] Clean the uploaded photo, removing the truck and neighboring equipment while preserving the bike.
+- [x] Add U-SFP CR800 as item 1090, refresh the quote catalog and sitemap, and verify the pre-owned list and quote-request flow.
+
 ## FAB Therawrap Table
 - [x] Add FAB 15-3352 adjustable 72" x 48" Therawrap table as item 1011 with matching dealer product photo, supplied specifications, bullet points and details.
 - [x] Mirror photo, refresh quote catalog and sitemap, and verify search and quote-request flow on desktop/mobile; 7 tests pass and build OK. Photo checked using identical repository mirror because localhost does not serve the asset proxy.

@@ -1111,6 +1111,7 @@ export const productImages: Record<string, string> = {
   "942": productAsset("used/U-WM-T12.png"),
   "943": productAsset("used/rolling-work-table.jpg"),
   "944": productAsset("used/wood-treatment-table-adjustable-backrest.png"),
+  "1090": productAsset("used/U-SFP-CR800.jpg"),
 };
 
 
